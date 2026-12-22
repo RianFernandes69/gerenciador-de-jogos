@@ -90,7 +90,7 @@ gerenciador-de-jogos/
 ├── README.md
 ├── teste_funcoes_v4.py
 ├── teste_funcoes.py
-└── teste_importacao.py
+└── teste_importação.py
 ```
 
 ## ▶️ Como executar
@@ -129,4 +129,4 @@ As versões são mantidas separadamente para demonstrar a evolução do código 
 
 ---
 
-Desenvolvido durante meus estudos de Python.
+Desenvolvido por **Rian Fernandes — RF.dev** durante os estudos de Python. [Perfil e projetos no GitHub](https://github.com/RianFernandes69/RianFernandes69) · [Portfólio](https://rianfernandes-dev.vercel.app/)
